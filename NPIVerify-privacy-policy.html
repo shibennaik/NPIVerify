@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!--
+  privacy-policy.html — NPIVerify Privacy Policy
+
+  Chrome Web Store REQUIRES a publicly hosted privacy policy before
+  your extension can be submitted for review. This page must be:
+
+    1. Hosted at a public URL (e.g. your website or GitHub Pages)
+    2. Linked in your Chrome Web Store Developer Dashboard
+    3. Accurate — it must describe exactly what data the extension touches
+
+  WHAT TO DO WITH THIS FILE:
+    Upload it to a public web host and paste the URL into the
+    "Privacy practices" section of your Chrome Web Store listing.
+
+  Free hosting options:
+    - GitHub Pages (free, takes ~2 minutes to set up)
+    - Netlify Drop (drag-and-drop, instant)
+    - Any web hosting you already own
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NPIVerify — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 720px;
+      margin: 60px auto;
+      padding: 0 24px;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; color: #0A0E1A; }
+    h2 { font-size: 18px; margin-top: 36px; margin-bottom: 8px; color: #1A3C6E; }
+    .meta { color: #666; font-size: 13px; margin-bottom: 40px; }
+    p  { margin-bottom: 14px; }
+    ul { margin: 8px 0 14px 24px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: #f0f7ff;
+      border-left: 4px solid #00E5FF;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+      font-weight: 500;
+    }
+    a { color: #1A56DB; }
+    footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #eee; font-size: 12px; color: #999; }
+  </style>
+</head>
+<body>
+
+  <h1>NPIVerify Privacy Policy</h1>
+  <div class="meta">
+    Last updated: February 2026 &nbsp;·&nbsp;
+    Applies to: NPIVerify Chrome Extension v1.0
+  </div>
+
+  <div class="highlight">
+    NPIVerify does not collect, store, or transmit any personal data.
+    All lookup history is stored locally on your device only and is
+    never sent to any server operated by NPIVerify.
+  </div>
+
+  <h2>What NPIVerify Does</h2>
+  <p>
+    NPIVerify is a Chrome browser extension that allows healthcare professionals
+    to look up provider information from the CMS NPPES (National Plan and Provider
+    Enumeration System) NPI Registry. It is a read-only tool — it only reads
+    publicly available data from the NPPES public API.
+  </p>
+
+  <h2>Data We Access</h2>
+  <p>NPIVerify accesses the following data during normal use:</p>
+  <ul>
+    <li>
+      <strong>Text you select on web pages</strong> — only when you right-click
+      selected text and choose "Look up NPI in NPPES". The selected text is validated
+      locally (on your device) and, if it is a valid NPI number, sent to the CMS NPPES
+      public API. We do not read any other content from the page.
+    </li>
+    <li>
+      <strong>NPI numbers you type into the extension</strong> — when you manually
+      type or paste an NPI into the search field. These are sent to the CMS NPPES
+      public API to retrieve provider data.
+    </li>
+    <li>
+      <strong>NPPES API responses</strong> — provider data returned by the CMS NPPES
+      API (name, specialty, address, taxonomy, etc.). This data is publicly available
+      and belongs to CMS / HHS, not NPIVerify.
+    </li>
+  </ul>
+
+  <h2>Data We Store Locally (On Your Device)</h2>
+  <p>
+    NPIVerify stores the following data in your browser's local storage
+    (<code>chrome.storage.local</code>) on your device only:
+  </p>
+  <ul>
+    <li>A list of up to 25 recently looked-up NPI numbers, provider names, and timestamps.</li>
+    <li>This data never leaves your device and is not accessible to NPIVerify or any third party.</li>
+    <li>You can delete this data at any time by clicking "Clear all" in the History tab,
+        or by removing the extension from Chrome.</li>
+  </ul>
+
+  <h2>Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do not collect your name, email address, or any account information.</li>
+    <li>We do not track which NPIs you look up.</li>
+    <li>We do not use analytics, telemetry, or crash reporting in v1.0.</li>
+    <li>We do not sell, share, or transmit any data to any third party.</li>
+    <li>We do not use cookies or tracking pixels.</li>
+    <li>We do not read the content of web pages you visit (beyond the specific text
+        you have selected and chosen to look up).</li>
+  </ul>
+
+  <h2>Third-Party Services</h2>
+  <p>
+    NPIVerify makes network requests to one external service:
+  </p>
+  <ul>
+    <li>
+      <strong>CMS NPPES NPI Registry API</strong>
+      (<a href="https://npiregistry.cms.hhs.gov" target="_blank">npiregistry.cms.hhs.gov</a>) —
+      a free public API operated by the U.S. Department of Health and Human Services.
+      When you look up an NPI, the NPI number is sent to this API to retrieve provider data.
+      CMS's own privacy policy governs this request. NPIVerify does not control or
+      have access to CMS's server logs.
+    </li>
+  </ul>
+  <p>
+    NPIVerify makes no other network requests. It does not contact any NPIVerify-owned
+    servers at any time.
+  </p>
+
+  <h2>Permissions Used and Why</h2>
+  <ul>
+    <li><strong>contextMenus</strong> — to add the "Look up NPI in NPPES" option to the right-click menu.</li>
+    <li><strong>storage</strong> — to save your lookup history locally on your device.</li>
+    <li><strong>downloads</strong> — to allow you to export provider data as CSV or JSON files.</li>
+    <li><strong>activeTab</strong> — to read selected text on the page you are viewing when you use the right-click menu.</li>
+    <li><strong>scripting</strong> — to open the extension popup after a right-click lookup.</li>
+    <li><strong>clipboardWrite</strong> — to copy the NPI number to your clipboard when you click "Copy NPI".</li>
+    <li><strong>host_permissions (npiregistry.cms.hhs.gov)</strong> — to make API requests to the NPPES registry.</li>
+  </ul>
+
+  <h2>Data Retention</h2>
+  <p>
+    Lookup history is stored on your device indefinitely until you clear it manually
+    (via the "Clear all" button in the History tab) or uninstall the extension.
+    Uninstalling the extension removes all locally stored data.
+  </p>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    NPIVerify is a professional tool intended for use by adults in healthcare
+    credentialing, network management, and related roles. It is not directed at
+    children under 13 and we do not knowingly collect data from children.
+  </p>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    If we update this policy, we will update the "Last updated" date at the top
+    of this page. Significant changes will be noted in the extension's Chrome Web
+    Store listing changelog.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have questions about this privacy policy or how NPIVerify handles data,
+    please contact us via the Chrome Web Store support page for NPIVerify.
+  </p>
+
+  <footer>
+    NPIVerify · Chrome Extension v1.0 · Privacy Policy · February 2026
+  </footer>
+
+</body>
+</html>
